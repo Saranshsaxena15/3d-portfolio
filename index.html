@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saransh Saxena</title>
+<meta name="description" content="Saransh Saxena, machine learning engineer. Multimodal RAG, deepfake detection, reinforcement learning and the apps around them, shown in 3D.">
+<meta name="theme-color" content="#f5b514">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5b514'/%3E%3Cg fill='%231b1530'%3E%3Ccircle cx='9' cy='9' r='4'/%3E%3Ccircle cx='23' cy='9' r='4'/%3E%3Ccircle cx='9' cy='23' r='4'/%3E%3C/g%3E%3Ccircle cx='23' cy='23' r='4' fill='%23c8102e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#bosch">Skip to work</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header>
+  <a href="#top">Saransh Saxena</a>
+  <nav aria-label="Main">
+    <a href="#bosch">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="top" data-shape="name" style="--bg:#f5b514">
+    <div class="copy">
+      <h1>I build machine learning systems you can look inside.</h1>
+      <p>I'm Saransh Saxena, ML intern at Bosch Research in Bengaluru and M.Tech student in ML/AI at IIIT Surat. Scroll, and the same points rebuild themselves into each project.</p>
+      <p class="links"><a class="btn" href="#bosch">See the work</a><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a></p>
+      <p class="hint">Drag the shapes to turn them.</p>
+    </div>
+  </section>
+
+  <section id="bosch" data-shape="docs" style="--bg:#8fcbe6">
+    <div class="copy">
+      <h2>Answers from documents, fully offline</h2>
+      <p class="meta">Bosch Research, Bengaluru. Machine learning intern, June 2026 to now</p>
+      <p>I'm building a multimodal RAG pipeline for in-house use. It reads documents, finds the right pages, reranks them and writes an answer with a local model, so nothing leaves the building.</p>
+      <p>On internal benchmarks it scored higher than a leading frontier model.</p>
+      <p class="cap">In the model: a stack of pages, with the retrieved ones pulled out.</p>
+    </div>
+  </section>
+
+  <section id="deepfake" data-shape="face" style="--bg:#f191b4">
+    <div class="copy">
+      <h2>Spotting a fake face, and showing where</h2>
+      <p class="meta">PyTorch, CNN-BiLSTM, Grad-CAM. Published at IEEE GCON 2026</p>
+      <p>The detector reads 16 frames of a video, follows how the face changes over time, and marks the areas that gave it away.</p>
+      <dl><div><dt>96.2%</dt><dd>accuracy in the paper</dd></div><div><dt>95.5%</dt><dd>from the saved models</dd></div></dl>
+      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/deepfake-detector">View code</a></p>
+      <p class="cap">In the model: one half is real, the other is coming apart. Red is illustrative attention.</p>
+    </div>
+  </section>
+
+  <section id="portfolio" data-shape="wealth" style="--bg:#9ad9b3">
+    <div class="copy">
+      <h2>Does a smarter model make a better portfolio?</h2>
+      <p class="meta">Python, PyTorch, reinforcement learning. Ongoing research</p>
+      <p>I tested simple rules against boosted trees and a PPO agent on large Indian stocks. The simple signal won. The complex models added nothing I could measure.</p>
+      <dl><div><dt>22.6%</dt><dd>a year, simple tilt</dd></div><div><dt>13.8%</dt><dd>a year, NIFTY 50</dd></div></dl>
+      <p class="small">Backtest, 2020 to 2025, after costs. Equal weighting came close at 21.6%.</p>
+      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/portfolio-rl">View code</a></p>
+      <p class="cap">In the model: real backtest curves. Front to back: NIFTY 50, risk parity, and the tilt in red.</p>
+    </div>
+  </section>
+
+  <section id="slicing" data-shape="slices" style="--bg:#ff9d66">
+    <div class="copy">
+      <h2>Sharing one 5G cell between three kinds of traffic</h2>
+      <p class="meta">NumPy, DQN, FedProx, SHAP. Simulation</p>
+      <p>Video, sensors and self-driving cars compete for 20 blocks of radio capacity. Each node learns from its own traffic, shares only model weights, and a small agent moves blocks when it helps.</p>
+      <dl><div><dt>2.6 ms</dt><dd>latency under stress</dd></div><div><dt>5.7 ms</dt><dd>with a fixed split</dd></div></dl>
+      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/5g-network-slicing">View code</a></p>
+      <p class="cap">In the model: video 12, sensors 2, cars 6. The red blocks moved from cars to video.</p>
+    </div>
+  </section>
+
+  <section id="indoor" data-shape="campus" style="--bg:#bdb4f2">
+    <div class="copy">
+      <h2>Finding a room where GPS can't</h2>
+      <p class="meta">React, Express, A* search</p>
+      <p>Scan a QR code to say where you are, pick a room, and follow the route. This is the real walking graph from the app, so try it.</p>
+      <p class="pick"><label for="room">Walk from the entrance to</label><select id="room"></select></p>
+      <p id="route" class="small" aria-live="polite"></p>
+      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/indoor-navigation">View code</a></p>
+    </div>
+  </section>
+
+  <section id="aegis" data-shape="bridge" style="--bg:#86d0cd">
+    <div class="copy">
+      <h2>A bridge that reports its own strain</h2>
+      <p class="meta">AEGIS. ESP32, LoRa mesh, Firebase, Android</p>
+      <p>Load and bend sensors along the bridge check each other's readings over a LoRa mesh, and a confirmed problem sends an instant phone alert.</p>
+      <p>There were no false alarms during testing.</p>
+      <p class="cap">In the model: sensors in red, with the mesh linking them.</p>
+    </div>
+  </section>
+
+  <section id="more" data-shape="clusters" style="--bg:#f6dd78">
+    <div class="copy">
+      <h2>More things I've built</h2>
+      <ul class="list">
+        <li><a href="https://github.com/Saranshsaxena15/wikinsight">WikiInsight</a><span>Groups live Wikipedia edits by meaning. The model shows the 60 largest clusters from one session.</span></li>
+        <li><a href="https://github.com/Saranshsaxena15/paisa-daily">Paisa Daily</a><span>A daily budget app that reads bank SMS and UPI payments.</span></li>
+        <li><b>Smart Gen Hospital Platform</b><span>Booking, patient history and a symptom chatbot. Paper accepted at ICRI 2024.</span></li>
+        <li><a href="https://github.com/Saranshsaxena15/medical-billing-audit">Medical billing audit</a><span>Product concept for catching wrong charges in medical bills.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" data-shape="net" style="--bg:#f0a48f">
+    <div class="copy">
+      <h2>About me</h2>
+      <ul class="list">
+        <li><b>M.Tech in ML/AI, IIIT Surat</b><span>2025 to 2027, CGPA 8.9</span></li>
+        <li><b>B.Tech in CSE, Lovely Professional University</b><span>2020 to 2024, CGPA 7.8</span></li>
+        <li><b>Rakuten Hackathon</b><span>Top 100 teams, from 8,000 participants</span></li>
+        <li><b>Code for Global Cause Hackathon</b><span>Top 10, from 2,000 participants</span></li>
+        <li><b>GATE 2024, Computer Science</b><span>90.2 percentile</span></li>
+      </ul>
+      <p><b>I work with</b> Python, PyTorch, TensorFlow, Java, C++, JavaScript, React, Node.js, SQL, MongoDB, AWS SageMaker and Azure AI.</p>
+    </div>
+  </section>
+
+  <section id="contact" data-shape="hello" style="--bg:#f5b514">
+    <div class="copy">
+      <h2>Have something worth building?</h2>
+      <p>Email is the quickest way to reach me.</p>
+      <p class="links"><a class="btn" href="mailto:saranshsaxena680@gmail.com">saranshsaxena680@gmail.com</a></p>
+      <p class="links"><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a><a href="https://leetcode.com/u/saranshsaxena680">LeetCode</a><a href="https://codeforces.com/profile/saranshsaxena680">Codeforces</a></p>
+    </div>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
