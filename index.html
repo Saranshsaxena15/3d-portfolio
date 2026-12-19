@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saransh Saxena</title>
-<meta name="description" content="Saransh Saxena, machine learning engineer. Multimodal RAG, deepfake detection, reinforcement learning and the apps around them, shown as small 3D games.">
+<meta name="description" content="Saransh Saxena, machine learning engineer. Multimodal RAG, deepfake detection, reinforcement learning and the apps around them, shown as a walk through a small 3D world.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cg fill='%23b8dcff'%3E%3Ccircle cx='9' cy='9' r='4'/%3E%3Ccircle cx='23' cy='9' r='4'/%3E%3Ccircle cx='9' cy='23' r='4'/%3E%3C/g%3E%3Ccircle cx='23' cy='23' r='4' fill='%23ffc4dc'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/src/style.css">
@@ -15,135 +15,91 @@
 
 <header>
   <a href="#top">Saransh Saxena</a>
-  <nav class="pips" aria-label="Games"><a href="#bosch" data-pip="bosch" style="--bg:#b8dcff" aria-label="Find the page"></a><a href="#deepfake" data-pip="deepfake" style="--bg:#ffc4dc" aria-label="Spot the fake"></a><a href="#portfolio" data-pip="portfolio" style="--bg:#bdf0cd" aria-label="Beat the market"></a><a href="#slicing" data-pip="slicing" style="--bg:#ffd2b0" aria-label="Run the cell"></a><a href="#indoor" data-pip="indoor" style="--bg:#d2c6ff" aria-label="Find the room"></a><a href="#aegis" data-pip="aegis" style="--bg:#b2ece8" aria-label="Catch the fault"></a><a href="#more" data-pip="more" style="--bg:#e4f0a6" aria-label="Odd one out"></a><a href="#about" data-pip="about" style="--bg:#ffc0b6" aria-label="Train the network"></a></nav>
-  <div class="hud"><span id="score"></span><button id="sound" type="button" aria-pressed="false">Sound off</button><a href="#contact">Contact</a></div>
+  <nav class="pips" aria-label="Stops"><a href="#top" style="--bg:#c9b6ff" aria-label="Start" title="Start"></a><a href="#bosch" style="--bg:#b5d9ff" aria-label="Bosch Research" title="Bosch Research"></a><a href="#deepfake" style="--bg:#ffbfd9" aria-label="Deepfake detector" title="Deepfake detector"></a><a href="#portfolio" style="--bg:#b6efca" aria-label="Portfolio research" title="Portfolio research"></a><a href="#slicing" style="--bg:#ffcdb0" aria-label="5G slicing" title="5G slicing"></a><a href="#indoor" style="--bg:#bcc8ff" aria-label="Indoor navigation" title="Indoor navigation"></a><a href="#aegis" style="--bg:#aeeae6" aria-label="Bridge sensors" title="Bridge sensors"></a><a href="#more" style="--bg:#cdeeb8" aria-label="More projects" title="More projects"></a><a href="#about" style="--bg:#ffbdb5" aria-label="About me" title="About me"></a><a href="#contact" style="--bg:#c9b6ff" aria-label="Contact" title="Contact"></a></nav>
+  <div class="hud"><span id="coins"></span><button id="sound" type="button" aria-pressed="false">Sound off</button><a href="#contact">Contact</a></div>
 </header>
 
 <main>
-  <section id="top" data-shape="name" style="--bg:#fff0a8;--pop:#ffb8d2">
+  <section id="top" data-name="Start" style="--bg:#c9b6ff">
     <div class="copy">
-      <h1>I build machine learning systems. Here you can play them.</h1>
+      <h1>I build machine learning systems. Take a walk through them.</h1>
       <p>I'm Saransh Saxena, ML intern at Bosch Research in Bengaluru and M.Tech student in ML/AI at IIIT Surat.</p>
-      <p class="game-only">The lights are out. There are eight quick games here, one for each stop, and every one you clear brings its colour back. You can also just scroll and read.</p>
-      <p class="links"><button id="start" class="btn game-only" type="button">Start playing</button><a href="#bosch">See the work</a><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a></p>
+      <p class="game-only">Press the button below and the robot walks to my first project. Holding the → key or scrolling works too.</p>
+      <p class="links"><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a></p>
     </div>
   </section>
 
-  <section id="bosch" data-shape="docs" style="--bg:#b8dcff;--pop:#fff0a8">
+  <section id="bosch" data-name="Bosch Research" style="--bg:#b5d9ff">
     <div class="copy">
       <h2>Answers from documents, fully offline</h2>
       <p class="meta">Bosch Research, Bengaluru. Machine learning intern, June 2026 to now</p>
       <p>I'm building a multimodal RAG pipeline for in-house use. It reads documents, finds the right pages, reranks them and writes an answer with a local model, so nothing leaves the building.</p>
       <p>On internal benchmarks it scored higher than a leading frontier model.</p>
-      <div class="play" data-game="bosch">
-        <h3>Find the page<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">A question comes in: how often should the filter be changed? Pick the page that answers it.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
     </div>
   </section>
 
-  <section id="deepfake" data-shape="face" style="--bg:#ffc4dc;--pop:#b4f0e2">
+  <section id="deepfake" data-name="Deepfake detector" style="--bg:#ffbfd9">
     <div class="copy">
       <h2>Spotting a fake face, and showing where</h2>
       <p class="meta">PyTorch, CNN-BiLSTM, Grad-CAM. Published at IEEE GCON 2026</p>
       <p>The detector reads 16 frames of a video, follows how the face changes over time, and marks the areas that gave it away.</p>
       <dl><div><dt>96.2%</dt><dd>accuracy in the paper</dd></div><div><dt>95.5%</dt><dd>from the saved models</dd></div></dl>
-      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/deepfake-detector">View code</a></p>
-      <div class="play" data-game="deepfake">
-        <h3>Spot the fake<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">One part of this face has been tampered with. Look for the spot where it slips, then tap it.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
+      <p class="links"><a href="https://github.com/Saranshsaxena15/deepfake-detector">View code</a></p>
     </div>
   </section>
 
-  <section id="portfolio" data-shape="wealth" style="--bg:#bdf0cd;--pop:#ffc4dc">
+  <section id="portfolio" data-name="Portfolio research" style="--bg:#b6efca">
     <div class="copy">
       <h2>Does a smarter model make a better portfolio?</h2>
       <p class="meta">Python, PyTorch, reinforcement learning. Ongoing research</p>
       <p>I tested simple rules against boosted trees and a PPO agent on large Indian stocks. The simple signal won. The complex models added nothing I could measure.</p>
       <dl><div><dt>22.6%</dt><dd>a year, simple tilt</dd></div><div><dt>13.8%</dt><dd>a year, NIFTY 50</dd></div></dl>
       <p class="small">Backtest, 2020 to 2025, after costs. Equal weighting came close at 21.6%.</p>
-      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/portfolio-rl">View code</a></p>
-      <div class="play" data-game="portfolio">
-        <h3>Beat the market<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">Five years of the NIFTY 50 in 14 seconds. Buy and sell when you like, and try to end above just holding it.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
+      <p class="links"><a href="https://github.com/Saranshsaxena15/portfolio-rl">View code</a></p>
     </div>
   </section>
 
-  <section id="slicing" data-shape="slices" style="--bg:#ffd2b0;--pop:#c9bcff">
+  <section id="slicing" data-name="5G slicing" style="--bg:#ffcdb0">
     <div class="copy">
       <h2>Sharing one 5G cell between three kinds of traffic</h2>
       <p class="meta">NumPy, DQN, FedProx, SHAP. Simulation</p>
       <p>Video, sensors and self-driving cars compete for 20 blocks of radio capacity. Each node learns from its own traffic, shares only model weights, and a small agent moves blocks when it helps.</p>
       <dl><div><dt>2.6 ms</dt><dd>latency under stress</dd></div><div><dt>5.7 ms</dt><dd>with a fixed split</dd></div></dl>
-      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/5g-network-slicing">View code</a></p>
-      <div class="play" data-game="slicing">
-        <h3>Run the cell<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">Demand keeps changing. Tap a column to give it blocks until all three have enough. Be quick.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
+      <p class="links"><a href="https://github.com/Saranshsaxena15/5g-network-slicing">View code</a></p>
     </div>
   </section>
 
-  <section id="indoor" data-shape="campus" style="--bg:#d2c6ff;--pop:#fff0a8">
+  <section id="indoor" data-name="Indoor navigation" style="--bg:#bcc8ff">
     <div class="copy">
       <h2>Finding a room where GPS can't</h2>
       <p class="meta">React, Express, A* search</p>
-      <p>Scan a QR code to say where you are, pick a room, and follow the route. This is the real walking graph from the app.</p>
-      <p class="pick"><label for="room">Walk from the entrance to</label><select id="room"></select></p>
-      <p id="route" class="small" aria-live="polite"></p>
-      <p class="links"><a class="btn" href="https://github.com/Saranshsaxena15/indoor-navigation">View code</a></p>
-      <div class="play" data-game="indoor">
-        <h3>Find the room<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">Walk from the entrance to the pin with the arrows on screen or on your keyboard. Shorter is better.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
+      <p>Scan a QR code to say where you are, pick a room, and follow the route. The model is the real floor plan, with the shortest way to the library.</p>
+      <p class="links"><a href="https://github.com/Saranshsaxena15/indoor-navigation">View code</a></p>
     </div>
   </section>
 
-  <section id="aegis" data-shape="bridge" style="--bg:#b2ece8;--pop:#ffbcae">
+  <section id="aegis" data-name="Bridge sensors" style="--bg:#aeeae6">
     <div class="copy">
       <h2>A bridge that reports its own strain</h2>
       <p class="meta">AEGIS. ESP32, LoRa mesh, Firebase, Android</p>
       <p>Load and bend sensors along the bridge check each other's readings over a LoRa mesh, and a confirmed problem sends an instant phone alert.</p>
       <p>There were no false alarms during testing.</p>
-      <div class="play" data-game="aegis">
-        <h3>Catch the fault<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">Two sensors next to each other lighting up is a real fault, so tap one. A single light is noise, so leave it.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
     </div>
   </section>
 
-  <section id="more" data-shape="clusters" style="--bg:#e4f0a6;--pop:#d2c6ff">
+  <section id="more" data-name="More projects" style="--bg:#cdeeb8">
     <div class="copy">
       <h2>More things I've built</h2>
       <ul class="list">
-        <li><a href="https://github.com/Saranshsaxena15/wikinsight">WikiInsight</a><span>Groups live Wikipedia edits by meaning. The bubbles are the 60 largest clusters from one session.</span></li>
+        <li><a href="https://github.com/Saranshsaxena15/wikinsight">WikiInsight</a><span>Groups live Wikipedia edits by meaning. The bubbles are the 40 largest groups from one session.</span></li>
         <li><a href="https://github.com/Saranshsaxena15/paisa-daily">Paisa Daily</a><span>A daily budget app that reads bank SMS and UPI payments.</span></li>
         <li><b>Smart Gen Hospital Platform</b><span>Booking, patient history and a symptom chatbot. Paper accepted at ICRI 2024.</span></li>
         <li><a href="https://github.com/Saranshsaxena15/medical-billing-audit">Medical billing audit</a><span>Product concept for catching wrong charges in medical bills.</span></li>
       </ul>
-      <div class="play" data-game="more">
-        <h3>Odd one out<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">WikiInsight groups edits by meaning. Do the same: tap the edit that belongs somewhere else.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
     </div>
   </section>
 
-  <section id="about" data-shape="net" style="--bg:#ffc0b6;--pop:#b8dcff">
+  <section id="about" data-name="About me" style="--bg:#ffbdb5">
     <div class="copy">
       <h2>About me</h2>
       <ul class="list">
@@ -154,27 +110,19 @@
         <li><b>GATE 2024, Computer Science</b><span>90.2 percentile</span></li>
       </ul>
       <p><b>I work with</b> Python, PyTorch, TensorFlow, Java, C++, JavaScript, React, Node.js, SQL, MongoDB, AWS SageMaker and Azure AI.</p>
-      <div class="play" data-game="about">
-        <h3>Train the network<span class="stars"></span></h3>
-        <p class="say" aria-live="polite">Watch the neurons fire, then repeat the pattern. It grows each time.</p>
-        <div class="ctl"></div>
-        <button class="go" type="button">Play</button>
-      </div>
     </div>
   </section>
 
-  <section id="contact" data-shape="hello" style="--bg:#fff0a8;--pop:#ffc4dc">
+  <section id="contact" data-name="Contact" style="--bg:#c9b6ff">
     <div class="copy">
       <h2>Have something worth building?</h2>
-      <p id="tally" class="game-only"></p>
       <p>Email is the quickest way to reach me.</p>
-      <p class="links"><a class="btn" href="mailto:saranshsaxena680@gmail.com">saranshsaxena680@gmail.com</a></p>
+      <p class="links"><a href="mailto:saranshsaxena680@gmail.com">saranshsaxena680@gmail.com</a></p>
       <p class="links"><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a><a href="https://leetcode.com/u/saranshsaxena680">LeetCode</a><a href="https://codeforces.com/profile/saranshsaxena680">Codeforces</a></p>
-      <button id="reset" type="button" hidden>Turn the lights off and start over</button>
     </div>
   </section>
 </main>
-<div id="spots"></div>
+<div id="walk"><button id="back" type="button" aria-label="Walk back">←</button><button id="go" type="button"><span></span> →</button></div>
 <script type="module" src="/src/main.js"></script>
 </body>
 </html>
