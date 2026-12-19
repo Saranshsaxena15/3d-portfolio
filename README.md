@@ -1,23 +1,19 @@
 # 3D portfolio
 
-My portfolio site, built as a set of small 3D games. It starts in the dark. Every project has a quick game based on how that project works, and clearing it floods the section with its colour. You can also skip the games and just scroll.
+My portfolio site, built as a short walk. A small robot follows a path, every step lights up a tile, and at each stop a 3D model and a card about that project pop up.
 
-One cloud of 26,000 points (15,000 on phones) rebuilds itself into each project as you move down the page.
+There is one thing to do: press the button and the robot walks to the next stop. Scrolling or holding the arrow keys works too, and the space bar makes it jump.
 
-| Section | Game | What it borrows from the project | Shape |
-|---|---|---|---|
-| Bosch Research | Find the page that answers a question | Retrieval and reranking | Stack of pages, example titles |
-| Deepfake detector | Spot the part of the face that was tampered with | Localising the fake region | Face |
-| Portfolio research | Trade five years of the NIFTY 50 in 14 seconds | The real backtest, 2020-2025 | Real growth curves |
-| 5G slicing | Move radio blocks as demand changes | The 12/2/6 split reached in the stress run | Blocks per slice |
-| Indoor navigation | Walk to a room by the shortest way | The app's real walking graph | Campus map |
-| AEGIS | Tap real faults, ignore noise | Sensors confirming each other | Suspension bridge |
-| WikiInsight and more | Find the edit that doesn't belong | Grouping by meaning | The 60 largest clusters from one session |
-| About | Repeat the pattern the neurons fire | Just for fun | Neural network |
-
-Each game gives up to three stars. Progress is stored in the browser only, and there's a link at the bottom to start over.
-
-You can drag the shapes to turn them, or click one to scatter it.
+| Stop | Model | Data behind it |
+|---|---|---|
+| Bosch Research | Stack of documents with one page pulled out | Illustration |
+| Deepfake detector | Block face with one half coming apart | Illustration |
+| Portfolio research | Rows of growing bars | Real backtest results, 2020-2025: NIFTY 50, risk parity, simple tilt |
+| 5G slicing | Radio mast and blocks per slice | Real 12/2/6 split reached in the stress run |
+| Indoor navigation | Floor plan with a route | Real walking graph from the app, shortest way to the library |
+| AEGIS | Suspension bridge you walk across | Illustration |
+| More projects | Bubbles sized by cluster | 40 largest WikiInsight clusters from one session |
+| About, Contact | Books, cap, trophy, letters | Illustration |
 
 ## Run it
 
@@ -30,12 +26,12 @@ npm run dev
 
 ## How it works
 
-- `src/shapes.js` turns each shape into a list of points with a colour.
-- `src/main.js` holds the scene, the score and the code that starts and stops games. One shader moves every point from one shape to the next based on scroll position. Another decides, pixel by pixel, which section's colours to use.
-- `src/games.js` has the eight games. Each one is a short function that gets the same set of helpers.
+- `index.html` holds all the text, one section per stop.
+- `src/main.js` turns the scroll position into a place on the path. Buttons and keys only scroll the page, so everything stays in step.
+- `src/world.js` builds the path, the robot and one model per stop.
 - `src/data.js` has the numbers taken from my projects.
-- `index.html` holds all the text.
+- `src/letters.json` has the few letter outlines needed for the 3D text, taken from the Archivo font.
 
 Built with three.js and Vite.
 
-If the visitor prefers reduced motion, the shapes switch without flying around. Without WebGL, the games are hidden and the rest works as a normal page.
+If the visitor prefers reduced motion, the robot moves straight to each stop and nothing sways. Without WebGL, the cards show as a normal page.
