@@ -15,15 +15,16 @@
 
 <header>
   <a href="#top">Saransh Saxena</a>
-  <nav class="pips" aria-label="Stops"><a href="#top" style="--bg:#c9b6ff" aria-label="Start" title="Start"></a><a href="#bosch" style="--bg:#b5d9ff" aria-label="Bosch Research" title="Bosch Research"></a><a href="#deepfake" style="--bg:#ffbfd9" aria-label="Deepfake detector" title="Deepfake detector"></a><a href="#portfolio" style="--bg:#b6efca" aria-label="Portfolio research" title="Portfolio research"></a><a href="#slicing" style="--bg:#ffcdb0" aria-label="5G slicing" title="5G slicing"></a><a href="#indoor" style="--bg:#bcc8ff" aria-label="Indoor navigation" title="Indoor navigation"></a><a href="#aegis" style="--bg:#aeeae6" aria-label="Bridge sensors" title="Bridge sensors"></a><a href="#more" style="--bg:#cdeeb8" aria-label="More projects" title="More projects"></a><a href="#about" style="--bg:#ffbdb5" aria-label="About me" title="About me"></a><a href="#contact" style="--bg:#c9b6ff" aria-label="Contact" title="Contact"></a></nav>
+  <nav class="pips" aria-label="Stops"><a href="#top" style="--bg:#c9b6ff" aria-label="Start" title="Start"></a><a href="#bosch" style="--bg:#b5d9ff" aria-label="Bosch Research" title="Bosch Research"></a><a href="#deepfake" style="--bg:#ffbfd9" aria-label="Deepfake detector" title="Deepfake detector"></a><a href="#portfolio" style="--bg:#b6efca" aria-label="Portfolio research" title="Portfolio research"></a><a href="#slicing" style="--bg:#ffcdb0" aria-label="5G slicing" title="5G slicing"></a><a href="#indoor" style="--bg:#bcc8ff" aria-label="Indoor navigation" title="Indoor navigation"></a><a href="#aegis" style="--bg:#aeeae6" aria-label="AEGIS" title="AEGIS"></a><a href="#more" style="--bg:#cdeeb8" aria-label="More projects" title="More projects"></a><a href="#about" style="--bg:#ffbdb5" aria-label="About me" title="About me"></a><a href="#contact" style="--bg:#c9b6ff" aria-label="Contact" title="Contact"></a></nav>
   <div class="hud"><span id="coins"></span><button id="sound" type="button" aria-pressed="false">Sound off</button><a href="#contact">Contact</a></div>
 </header>
 
 <main>
   <section id="top" data-name="Start" style="--bg:#c9b6ff">
     <div class="copy">
-      <h1>I build machine learning systems. Take a walk through them.</h1>
+      <h1>I teach machines to read, see and decide.</h1>
       <p>I'm Saransh Saxena, ML intern at Bosch Research in Bengaluru and M.Tech student in ML/AI at IIIT Surat.</p>
+      <p>Engineering drawings, faked faces, moving markets, crowded networks. Every stop on this path is a hard problem I turned into something that works.</p>
       <p class="game-only">Press the button below and the robot walks to my first project. Holding the → key or scrolling works too.</p>
       <p class="links"><a href="https://github.com/Saranshsaxena15">GitHub</a><a href="https://www.linkedin.com/in/saransh-saxena-ss15ss12">LinkedIn</a></p>
     </div>
@@ -31,59 +32,82 @@
 
   <section id="bosch" data-name="Bosch Research" style="--bg:#b5d9ff">
     <div class="copy">
-      <h2>Answers from documents, fully offline</h2>
+      <h2>Ask the hardest documents anything</h2>
       <p class="meta">Bosch Research, Bengaluru. Machine learning intern, June 2026 to now</p>
-      <p>I'm building a multimodal RAG pipeline for in-house use. It reads documents, finds the right pages, reranks them and writes an answer with a local model, so nothing leaves the building.</p>
-      <p>On internal benchmarks it scored higher than a leading frontier model.</p>
+      <p>Most tools can search plain text. I'm building a multimodal RAG pipeline that answers from the pages they struggle with:</p>
+      <ul class="tags"><li>Complex tables</li><li>Charts</li><li>Engineering diagrams</li><li>Technical drawings</li></ul>
+      <p>It finds the right pages, reranks them and writes the answer with a local model. Everything runs offline, so nothing leaves the building.</p>
+      <p><b>On internal benchmarks it scored higher than a leading frontier model.</b></p>
     </div>
   </section>
 
   <section id="deepfake" data-name="Deepfake detector" style="--bg:#ffbfd9">
     <div class="copy">
-      <h2>Spotting a fake face, and showing where</h2>
-      <p class="meta">PyTorch, CNN-BiLSTM, Grad-CAM. Published at IEEE GCON 2026</p>
-      <p>The detector reads 16 frames of a video, follows how the face changes over time, and marks the areas that gave it away.</p>
-      <dl><div><dt>96.2%</dt><dd>accuracy in the paper</dd></div><div><dt>95.5%</dt><dd>from the saved models</dd></div></dl>
+      <h2>It spots the fake, then shows you where</h2>
+      <p class="meta">Published research, IEEE GCON 2026</p>
+      <p>My paper on explainable deepfake detection was published at IEEE GCON 2026. The model reads 16 frames of a video, follows how the face changes over time, and lights up the areas that gave it away.</p>
+      <dl><div><dt>96.2%</dt><dd>accuracy in the paper</dd></div><div><dt>95.5%</dt><dd>with the saved models, 3 combined</dd></div></dl>
+      <p class="small"><b>Built with</b> PyTorch, CNN, BiLSTM, temporal attention, Grad-CAM, OpenCV, Streamlit</p>
       <p class="links"><a href="https://github.com/Saranshsaxena15/deepfake-detector">View code</a></p>
     </div>
   </section>
 
   <section id="portfolio" data-name="Portfolio research" style="--bg:#b6efca">
     <div class="copy">
-      <h2>Does a smarter model make a better portfolio?</h2>
-      <p class="meta">Python, PyTorch, reinforcement learning. Ongoing research</p>
-      <p>I tested simple rules against boosted trees and a PPO agent on large Indian stocks. The simple signal won. The complex models added nothing I could measure.</p>
-      <dl><div><dt>22.6%</dt><dd>a year, simple tilt</dd></div><div><dt>13.8%</dt><dd>a year, NIFTY 50</dd></div></dl>
-      <p class="small">Backtest, 2020 to 2025, after costs. Equal weighting came close at 21.6%.</p>
+      <h2>Beating the NIFTY 50</h2>
+      <p class="meta">Quant research, ongoing</p>
+      <dl><div><dt>22.6%</dt><dd>a year, my strategy</dd></div><div><dt>13.8%</dt><dd>a year, NIFTY 50</dd></div></dl>
+      <p>In the backtest, ₹1 lakh grew to ₹3.3 lakh. The index reached ₹2.1 lakh, with a deeper worst fall (38.4% against 32.5%).</p>
+      <ol class="steps">
+        <li><b>Balance the risk.</b> Hierarchical Risk Parity spreads money over 49 large stocks, so no one group dominates.</li>
+        <li><b>Lean into strength.</b> A score from several momentum horizons moves weight to the leaders.</li>
+        <li><b>Test it honestly.</b> Train on the past, trade the next year, pay costs on every trade.</li>
+      </ol>
+      <p>I also put it up against boosted trees and a PPO agent. The simpler strategy had the higher return.</p>
+      <p class="small"><b>Built with</b> Python, PyTorch, PPO, Stable-Baselines3, Gymnasium, scikit-learn, SciPy, pandas, NumPy</p>
+      <p class="small">Backtest on today's large stocks, 2020 to 2025, after costs. Index without dividends. Equal weighting made 21.6%.</p>
       <p class="links"><a href="https://github.com/Saranshsaxena15/portfolio-rl">View code</a></p>
     </div>
   </section>
 
   <section id="slicing" data-name="5G slicing" style="--bg:#ffcdb0">
     <div class="copy">
-      <h2>Sharing one 5G cell between three kinds of traffic</h2>
-      <p class="meta">NumPy, DQN, FedProx, SHAP. Simulation</p>
-      <p>Video, sensors and self-driving cars compete for 20 blocks of radio capacity. Each node learns from its own traffic, shares only model weights, and a small agent moves blocks when it helps.</p>
-      <dl><div><dt>2.6 ms</dt><dd>latency under stress</dd></div><div><dt>5.7 ms</dt><dd>with a fixed split</dd></div></dl>
+      <h2>Half the delay when 5G gets crowded</h2>
+      <p class="meta">Federated learning and reinforcement learning, simulated</p>
+      <p>Video, sensors and self-driving cars compete for one cell. Normal slicing gives each a fixed share. Mine predicts demand and moves capacity before a slice runs short.</p>
+      <table>
+        <thead><tr><th scope="col">Average delay</th><th scope="col">Heavy load</th><th scope="col">Normal load</th></tr></thead>
+        <tbody>
+          <tr class="win"><th scope="row">My slicing</th><td>2.6 ms</td><td>1.25 ms</td></tr>
+          <tr><th scope="row">Normal fixed slicing</th><td>5.7 ms</td><td>1.28 ms</td></tr>
+          <tr><th scope="row">Central controller</th><td>10.3 ms</td><td>4.5 ms</td></tr>
+        </tbody>
+      </table>
+      <p><b>54% less delay under heavy load</b>, for about 5% more energy. Each slice shares only model weights, never its raw traffic.</p>
+      <p class="small"><b>Built with</b> Python, NumPy, LSTM, DQN, FedProx, SHAP</p>
       <p class="links"><a href="https://github.com/Saranshsaxena15/5g-network-slicing">View code</a></p>
     </div>
   </section>
 
   <section id="indoor" data-name="Indoor navigation" style="--bg:#bcc8ff">
     <div class="copy">
-      <h2>Finding a room where GPS can't</h2>
-      <p class="meta">React, Express, A* search</p>
-      <p>Scan a QR code to say where you are, pick a room, and follow the route. The model is the real floor plan, with the shortest way to the library.</p>
+      <h2>Finding the way where GPS can't</h2>
+      <p class="meta">Implemented in our college</p>
+      <p>We put this to work in our own college building. Scan a QR code to say where you are, pick a room, and follow the route turn by turn. The model beside you is the real floor plan.</p>
+      <dl><div><dt>27</dt><dd>places to go</dd></div><div><dt>702</dt><dd>routes checked, all found</dd></div></dl>
+      <p class="small"><b>Built with</b> React, Vite, Node.js, Express, A* search, html5-qrcode, SVG maps, Vercel</p>
       <p class="links"><a href="https://github.com/Saranshsaxena15/indoor-navigation">View code</a></p>
     </div>
   </section>
 
-  <section id="aegis" data-name="Bridge sensors" style="--bg:#aeeae6">
+  <section id="aegis" data-name="AEGIS" style="--bg:#aeeae6">
     <div class="copy">
-      <h2>A bridge that reports its own strain</h2>
-      <p class="meta">AEGIS. ESP32, LoRa mesh, Firebase, Android</p>
-      <p>Load and bend sensors along the bridge check each other's readings over a LoRa mesh, and a confirmed problem sends an instant phone alert.</p>
-      <p>There were no false alarms during testing.</p>
+      <h2>AEGIS: a bridge with a nervous system</h2>
+      <p class="meta">IoT and microcontrollers (MC)</p>
+      <p>AEGIS lets a bridge feel its own strain and call for help. ESP32 microcontrollers read load and bend sensors along the bridge and talk to each other over a long-range LoRa mesh.</p>
+      <p>The sensors check each other's readings before anyone is alerted. Once a problem is confirmed, a warning goes straight to a phone.</p>
+      <p><b>No false alarms during testing.</b></p>
+      <p class="small"><b>Built with</b> ESP32, load and flex sensors, LoRa mesh, Firebase, Android</p>
     </div>
   </section>
 
@@ -109,7 +133,9 @@
         <li><b>Code for Global Cause Hackathon</b><span>Top 10, from 2,000 participants</span></li>
         <li><b>GATE 2024, Computer Science</b><span>90.2 percentile</span></li>
       </ul>
-      <p><b>I work with</b> Python, PyTorch, TensorFlow, Java, C++, JavaScript, React, Node.js, SQL, MongoDB, AWS SageMaker and Azure AI.</p>
+      <p><b>I work with</b></p>
+      <ul class="tags"><li>RAG</li><li>ML and AI</li><li>LLM evaluation</li><li>Deep learning</li><li>Computer vision</li><li>NLP</li></ul>
+      <p class="small"><b>Tools</b> Python, PyTorch, TensorFlow, Java, C++, JavaScript, React, Node.js, SQL, MongoDB, AWS SageMaker, Azure AI</p>
     </div>
   </section>
 

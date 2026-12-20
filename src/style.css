@@ -65,6 +65,16 @@ dt { font-size: clamp(32px, 2.8vw, 42px); font-weight: 780; font-stretch: 116%; 
 dd { margin: 5px 0 0; font-size: 15px; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-weight: 640; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 7px; }
+.tags li { padding: 4px 12px; border-radius: 10px; background: var(--black); color: var(--bg); font-weight: 640; font-size: 15px; }
+.steps { margin: 0; padding-left: 1.3em; display: grid; gap: 5px; font-size: 16px; line-height: 1.4; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 10px; text-align: right; font-weight: 500; border-bottom: 1px solid #0a0a0a40; }
+th:first-child { text-align: left; }
+thead th { font-weight: 640; }
+.win > * { background: var(--black); color: var(--bg); font-weight: 720; }
+.win th { border-radius: 10px 0 0 10px; }
+.win td:last-child { border-radius: 0 10px 10px 0; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .list li { display: grid; gap: 1px; }
 .list a, .list b { font-weight: 700; font-size: 18px; justify-self: start; }
@@ -91,6 +101,9 @@ dd { margin: 5px 0 0; font-size: 15px; }
 @media (max-height: 720px) and (min-width: 901px) {
   body { font-size: 15px; line-height: 1.4; }
   h1, h2 { font-size: 26px; }
-  .copy { gap: 8px; padding: 18px 22px; }
+  .copy { gap: 6px; padding: 14px 22px; }
+  .steps { font-size: 14px; gap: 2px; }
+  .small { font-size: 13px; }
+  #portfolio .links a { min-height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { .gl *, .gl ::before { transition: none; } }
