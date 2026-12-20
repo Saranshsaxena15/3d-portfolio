@@ -75,6 +75,9 @@ thead th { font-weight: 640; }
 .win > * { background: var(--black); color: var(--bg); font-weight: 720; }
 .win th { border-radius: 10px 0 0 10px; }
 .win td:last-child { border-radius: 0 10px 10px 0; }
+.live { background: var(--black); color: var(--bg); padding: 0 16px; border-radius: 12px; text-decoration: none; }
+.live:hover { text-decoration: underline; }
+.list span a { font-size: inherit; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .list li { display: grid; gap: 1px; }
 .list a, .list b { font-weight: 700; font-size: 18px; justify-self: start; }
